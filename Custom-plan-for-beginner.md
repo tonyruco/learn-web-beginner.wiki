@@ -1,9 +1,5 @@
-Custom plan for beginner
-------------------------
-Set up development environment
-- Install tools
-  - IDE:	
-	- Install Visual Studio Comunity Edition: https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&passive=false&cid=2030
+# Set up development environment
+  - Install Visual Studio Comunity Edition: https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&passive=false&cid=2030
   - Set up version control 
   - Git overview: https://www.linkedin.com/learning/git-from-scratch/git-from-scratch?autoplay=true&u=2131098								
   - Sign up/create account on github: 
